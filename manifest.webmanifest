@@ -1,0 +1,21 @@
+{
+    "display":  "standalone",
+    "lang":  "fr",
+    "icons":  [
+                  {
+                      "type":  "image/png",
+                      "sizes":  "192x192",
+                      "src":  "icon-192.png"
+                  },
+                  {
+                      "type":  "image/png",
+                      "sizes":  "512x512",
+                      "src":  "icon-512.png"
+                  }
+              ],
+    "name":  "EduProf EPS 25.0",
+    "theme_color":  "#123b60",
+    "start_url":  "./index.html",
+    "scope":  "./",
+    "short_name":  "EduProf"
+}

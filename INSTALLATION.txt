@@ -1,0 +1,1 @@
+Publier tous ces fichiers sur un hebergement HTTPS autorise, puis ouvrir le lien sur la tablette. Android: Chrome, menu, Installer. iPad: Safari, Partager, Ajouter a l ecran d accueil. Le ZIP seul ne peut pas installer directement une PWA.
